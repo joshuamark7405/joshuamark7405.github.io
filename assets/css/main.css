@@ -3219,3 +3219,27 @@ input, select, textarea {
 			}
 
 	}
+
+	@media screen and (min-width: 737px) {
+	#two .side-caption {
+		position: relative;
+	}
+
+	#two .side-caption .image {
+		margin-bottom: 0;
+	}
+
+	#two .side-caption .caption {
+		position: absolute;
+		right: 100%;              /* shift into the left column */
+		bottom: 0;                /* line up with bottom of image */
+		width: 100%;
+		box-sizing: border-box;
+		padding-left: inherit;    /* match the column gutter */
+		text-align: left;        /* points the text toward its image */
+	}
+
+	#two .side-caption .caption p {
+		margin-bottom: 0;
+	}
+}
