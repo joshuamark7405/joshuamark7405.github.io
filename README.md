@@ -15,7 +15,7 @@ Unless otherwise noted, original content and code added by Joshua Mark are © 20
 		Unsplash (unsplash.com)
 	
   Icons:
-		Font Awesome (fontawesome.io)
+		Font Awesome (fontawesome.io), Vecteezy.com
 	
   Other:
 		jQuery (jquery.com),
