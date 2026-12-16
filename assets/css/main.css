@@ -3220,7 +3220,7 @@ input, select, textarea {
 
 	}
 
-	@media screen and (min-width: 737px) {
+	@media screen and (min-width: 740px) {
 	#two .side-caption {
 		position: relative;
 	}
@@ -3242,4 +3242,24 @@ input, select, textarea {
 	#two .side-caption .caption p {
 		margin-bottom: 0;
 	}
+}
+
+a.image.hover-img {
+	position: relative;
+	display: block;
+}
+
+a.image.hover-img img.hover {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	opacity: 0;
+	transition: opacity 0.3s ease;
+}
+
+a.image.hover-img:hover img.hover,
+a.image.hover-img:focus-visible img.hover {
+	opacity: 1;
 }
